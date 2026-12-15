@@ -1,0 +1,21 @@
+{
+  "vocab_size": 730,
+  "embedding_dim": 64,
+  "hidden_dim": 64,
+  "max_length": 80,
+  "padding_index": 0,
+  "unknown_index": 1,
+  "labels": {
+    "negative": 0,
+    "positive": 1
+  },
+  "tokenizer": "lowercase regex tokenizer",
+  "dataset_file": "/kaggle/input/datasets/aimenkhan1/student-feedback-sentiment/student_feedback_sentiment.csv",
+  "dataset_source": "Hannes111/student_feedback_sentiment; derived from brarajit18/student-feedback-dataset",
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15
+  },
+  "seed": 42
+}

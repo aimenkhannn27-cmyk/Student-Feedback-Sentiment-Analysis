@@ -1,0 +1,5 @@
+text,RNN prediction,RNN confidence,LSTM prediction,LSTM confidence
+The teachers explain concepts clearly and support students.,negative,0.9652,positive,0.9947
+The classroom facilities are poor and need improvement.,positive,0.9905,negative,0.9642
+The library has useful books and a quiet study environment.,positive,0.8652,negative,0.6945
+The laboratory equipment is broken and unavailable.,positive,0.991,positive,0.7336
